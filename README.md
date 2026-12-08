@@ -1,8 +1,8 @@
 # Calculadora
 
-Calculadora simples em HTML, CSS e JavaScript.
+Calculadora simples em HTML, CSS e JavaScript. 
 
-## Como usar
+## Como usar (pa rodar liso kk)
 
 Abra o arquivo `index.html` no navegador, ou publique o repositório com o GitHub Pages.
 
